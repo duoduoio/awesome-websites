@@ -544,6 +544,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://stayput.dev](https://stayput.dev/) : Free file tools that run in your browser: convert HEIC photos, compress images and PDFs, merge PDFs, trim video. Your files are not uploaded. :free:
 
 ## T :
+* [https://tinymast.com](https://tinymast.com/) : Free online image and PDF toolkit — compress images to a target KB size in batches of up to 100, and compress, merge, split and OCR PDFs; no signup. Files are uploaded for processing and deleted within 24 hours. :free:
 * [https://threshinggame.space](https://threshinggame.space/) : Wingbound is an original five-choice dragon rider fan quiz with transparent scoring, replay and spoiler-free archetype results. Free without an account; independent of Dragonkind. :free:
 * [http://typatone.com](http://typatone.com/) : Type some random stuff and enjoy the music.
 * [http://www.theuselessweb.com](http://www.theuselessweb.com/) : This website takes you to another brilliant and useless website every time you click. Great place to kill the time.
